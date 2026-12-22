@@ -1,0 +1,6 @@
+{
+  "name": "CUBILLO 360",
+  "version": "0.5.3",
+  "releaseDate": "2026-12-22",
+  "notes": "Inicio simplificado con solo usuario y contraseña; detección automática del perfil y acceso total del dueño a todos los módulos."
+}
